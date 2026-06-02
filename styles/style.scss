@@ -1,0 +1,9 @@
+@import "./_variables";
+
+* {
+    margin: 0;
+}
+
+.name {
+    @include text-preset-1;
+}

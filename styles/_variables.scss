@@ -1,0 +1,53 @@
+$black: #121212;
+$dark_blue: #19202d;
+$grey100: #e7eaee;
+$grey200: #cfcfcf;
+$grey400: #676d7e;
+$grey500: #48556a;
+$purple50: #ede4ff;
+$purple300: #a775f1;
+$purple500: #733fc8;
+$spacing500: 2.5rem;
+$spacing400: 2rem;
+$spacing300: 1.5rem;
+$spacing200: 1rem;
+$spacing100: 0.5rem;
+$spacing50: 0.25rem;
+
+@mixin text-preset-1 {
+  font-family: "Barlow Semi Condensed";
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 120%;
+  color: $grey500;
+}
+
+@mixin text-preset-2 {
+    font-family: "Barlow Semi Condensed";
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 110%;
+    color: $grey500;
+}
+
+@mixin text-preset-3 {
+    font-family: "Barlow Semi Condensed";
+    font-size: 0.8125rem;
+    font-weight: 500;
+    line-height: 140%;
+    color: $grey500;
+    opacity: 0.7;
+}
+
+@mixin text-preset-3 {
+    font-family: "Barlow Semi Condensed";
+    font-size: 0.6875rem;
+    font-weight: 500;
+    line-height: 110%;
+    color: $grey500;
+    opacity: 0.5;
+}
+
+
+
+
