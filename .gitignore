@@ -1,0 +1,13 @@
+# Design files (please do not remove 🙂)
+*.fig
+/design
+
+# Misc
+*.log
+*.pem
+.DS_Store
+Thumbs.db
+README-template.md
+README.md
+
+/.vscode
