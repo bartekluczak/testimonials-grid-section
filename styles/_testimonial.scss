@@ -1,0 +1,33 @@
+
+.testimonial {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing200;
+    max-width: 19rem;
+    padding: $spacing400;
+    border-radius: 8px;
+    background-color: $black;
+}
+
+.testimonial--daniel {
+    background-color: $purple500;
+
+}
+
+.testimonial--jonathan {
+    background-color: $grey500;
+}
+
+.testimonial--jeanette, .testimonial--kira{
+    background-color: $white;
+}
+
+.testimonial--patrick {
+    background-color: $dark_blue;
+}
+
+img {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+}

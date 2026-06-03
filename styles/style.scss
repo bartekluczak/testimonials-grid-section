@@ -1,5 +1,6 @@
 @import "./_variables";
 @import "./typography";
+@import "./testimonial";
 
 * {
     margin: 0;
@@ -9,7 +10,14 @@ body {
     background-color: $background;
 }
 
-header {
-    display: flex;
+main {
+    display: grid;
+    justify-items: center;
+    padding-inline: $spacing200;
+    gap: $spacing400;
 }
 
+header {
+    display: flex;
+    gap: $spacing200;
+}
