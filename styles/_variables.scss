@@ -1,3 +1,4 @@
+$background: #f6f5f6;
 $black: #121212;
 $dark_blue: #19202d;
 $grey100: #e7eaee;
@@ -39,7 +40,7 @@ $spacing50: 0.25rem;
     opacity: 0.7;
 }
 
-@mixin text-preset-3 {
+@mixin text-preset-4 {
     font-family: "Barlow Semi Condensed";
     font-size: 0.6875rem;
     font-weight: 500;

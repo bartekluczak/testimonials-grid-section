@@ -1,9 +1,15 @@
 @import "./_variables";
+@import "./typography";
 
 * {
     margin: 0;
 }
 
-.name {
-    @include text-preset-1;
+body {
+    background-color: $background;
 }
+
+header {
+    display: flex;
+}
+
