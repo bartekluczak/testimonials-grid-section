@@ -51,6 +51,12 @@
   padding: 2rem;
   border-radius: 8px;
   background-color: #121212;
+  box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
+}
+
+header {
+  display: flex;
+  gap: 1rem;
 }
 
 .testimonial--daniel {
@@ -81,16 +87,12 @@ img {
 
 body {
   background-color: #f6f5f6;
+  padding-block: 2rem;
 }
 
 main {
   display: grid;
   justify-items: center;
-  padding-inline: 1rem;
   gap: 2rem;
-}
-
-header {
-  display: flex;
-  gap: 1rem;
+  padding-inline: 1rem;
 }/*# sourceMappingURL=style.css.map */

@@ -7,6 +7,12 @@
     padding: $spacing400;
     border-radius: 8px;
     background-color: $black;
+    box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
+}
+
+header {
+    display: flex;
+    gap: $spacing200;
 }
 
 .testimonial--daniel {
