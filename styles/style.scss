@@ -17,3 +17,8 @@ main {
   gap: variables.$spacing400;
   padding-inline: variables.$spacing200;
 }
+
+.sr-only {
+  position: absolute;
+  clip: rect(0, 0, 0, 0);
+}
