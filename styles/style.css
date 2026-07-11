@@ -30,16 +30,20 @@
   color: #fff;
 }
 
-.testimonial--jeanette .testimonial__name, .testimonial--kira .testimonial__name {
+.testimonial--jeanette .testimonial__name,
+.testimonial--kira .testimonial__name {
   color: #48556a;
 }
-.testimonial--jeanette .testimonial__status, .testimonial--kira .testimonial__status {
+.testimonial--jeanette .testimonial__status,
+.testimonial--kira .testimonial__status {
   color: #676d7e;
 }
-.testimonial--jeanette .testimonial__lead, .testimonial--kira .testimonial__lead {
+.testimonial--jeanette .testimonial__lead,
+.testimonial--kira .testimonial__lead {
   color: #48556a;
 }
-.testimonial--jeanette .testimonial__body, .testimonial--kira .testimonial__body {
+.testimonial--jeanette .testimonial__body,
+.testimonial--kira .testimonial__body {
   color: #676d7e;
 }
 
@@ -67,7 +71,8 @@ header {
   background-color: #48556a;
 }
 
-.testimonial--jeanette, .testimonial--kira {
+.testimonial--jeanette,
+.testimonial--kira {
   background-color: #fff;
 }
 

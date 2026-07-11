@@ -1,19 +1,22 @@
+@use "../styles/_variables.scss";
+
 .testimonial__name {
-    @include textPreset2();
+  @include variables.textPreset2;
 }
 
 .testimonial__status {
-    @include textPreset4();
+  @include variables.textPreset4;
 }
 
 .testimonial__lead {
-    @include textPreset1();
+  @include variables.textPreset1;
 }
 
 .testimonial__body {
-    @include textPreset3();
+  @include variables.textPreset3;
 }
 
-.testimonial--jeanette, .testimonial--kira  {
-    @include textPresetGray();
+.testimonial--jeanette,
+.testimonial--kira {
+  @include variables.textPresetGray;
 }

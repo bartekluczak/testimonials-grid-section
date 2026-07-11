@@ -1,39 +1,40 @@
+@use "../styles/_variables.scss";
 
 .testimonial {
-    display: flex;
-    flex-direction: column;
-    gap: $spacing200;
-    max-width: 19rem;
-    padding: $spacing400;
-    border-radius: 8px;
-    background-color: $black;
-    box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: variables.$spacing200;
+  max-width: 19rem;
+  padding: variables.$spacing400;
+  border-radius: 8px;
+  background-color: variables.$black;
+  box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
 }
 
 header {
-    display: flex;
-    gap: $spacing200;
+  display: flex;
+  gap: variables.$spacing200;
 }
 
 .testimonial--daniel {
-    background-color: $purple500;
-
+  background-color: variables.$purple500;
 }
 
 .testimonial--jonathan {
-    background-color: $grey500;
+  background-color: variables.$grey500;
 }
 
-.testimonial--jeanette, .testimonial--kira{
-    background-color: $white;
+.testimonial--jeanette,
+.testimonial--kira {
+  background-color: variables.$white;
 }
 
 .testimonial--patrick {
-    background-color: $dark_blue;
+  background-color: variables.$dark_blue;
 }
 
 img {
-    width: 1.75rem;
-    height: 1.75rem;
-    border-radius: 50%;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
 }

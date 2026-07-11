@@ -25,43 +25,43 @@ $spacing50: 0.25rem;
 }
 
 @mixin textPreset2 {
-    font-family: "Barlow Semi Condensed";
-    font-size: 0.8125rem;
-    font-weight: 500;
-    line-height: 110%;
-    color: $white;
+  font-family: "Barlow Semi Condensed";
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 110%;
+  color: $white;
 }
 
 @mixin textPreset3 {
-    font-family: "Barlow Semi Condensed";
-    font-size: 0.8125rem;
-    font-weight: 500;
-    line-height: 140%;
-    color: $white;
+  font-family: "Barlow Semi Condensed";
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 140%;
+  color: $white;
 }
 
 @mixin textPreset4 {
-    font-family: "Barlow Semi Condensed";
-    font-size: 0.6875rem;
-    font-weight: 500;
-    line-height: 110%;
-    color: $white;
+  font-family: "Barlow Semi Condensed";
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 110%;
+  color: $white;
 }
 
 @mixin textPresetGray {
-    .testimonial__name {
-        color: $grey500
-    }
+  .testimonial__name {
+    color: $grey500;
+  }
 
-    .testimonial__status{
-        color: $grey400
-    }
+  .testimonial__status {
+    color: $grey400;
+  }
 
-    .testimonial__lead {
-        color: $grey500;
-    }
+  .testimonial__lead {
+    color: $grey500;
+  }
 
-    .testimonial__body {
-        color: $grey400
-    }
+  .testimonial__body {
+    color: $grey400;
+  }
 }
