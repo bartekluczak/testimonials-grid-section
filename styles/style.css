@@ -1,50 +1,33 @@
 .testimonial__name {
   font-family: "Barlow Semi Condensed";
+  color: var(--text-primary, #fff);
   font-size: 0.8125rem;
   font-weight: 500;
   line-height: 110%;
-  color: #fff;
 }
 
 .testimonial__status {
   font-family: "Barlow Semi Condensed";
+  color: var(--text-muted, #fff);
   font-size: 0.6875rem;
   font-weight: 500;
   line-height: 110%;
-  color: #fff;
 }
 
 .testimonial__lead {
   font-family: "Barlow Semi Condensed";
+  color: var(--text-primary, #fff);
   font-size: 1.25rem;
   font-weight: 600;
   line-height: 120%;
-  color: #fff;
 }
 
 .testimonial__body {
   font-family: "Barlow Semi Condensed";
+  color: var(--text-muted, #fff);
   font-size: 0.8125rem;
   font-weight: 500;
   line-height: 140%;
-  color: #fff;
-}
-
-.testimonial--jeanette .testimonial__name,
-.testimonial--kira .testimonial__name {
-  color: #48556a;
-}
-.testimonial--jeanette .testimonial__status,
-.testimonial--kira .testimonial__status {
-  color: #676d7e;
-}
-.testimonial--jeanette .testimonial__lead,
-.testimonial--kira .testimonial__lead {
-  color: #48556a;
-}
-.testimonial--jeanette .testimonial__body,
-.testimonial--kira .testimonial__body {
-  color: #676d7e;
 }
 
 .testimonial {
@@ -54,7 +37,7 @@
   max-width: 19rem;
   padding: 2rem;
   border-radius: 8px;
-  background-color: #121212;
+  background-color: var(--card-bg, #121212);
   box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
 }
 
@@ -63,27 +46,29 @@
   gap: 1rem;
 }
 
-.testimonial--daniel {
-  background-color: #733fc8;
-}
-
-.testimonial--jonathan {
-  background-color: #48556a;
-}
-
-.testimonial--jeanette,
-.testimonial--kira {
-  background-color: #fff;
-}
-
-.testimonial--patrick {
-  background-color: #19202d;
-}
-
 img {
   width: 1.75rem;
   height: 1.75rem;
   border-radius: 50%;
+}
+
+.testimonial--daniel {
+  --card-bg: #733fc8;
+}
+
+.testimonial--jonathan {
+  --card-bg: #48556a;
+}
+
+.testimonial--patrick {
+  --card-bg: #19202d;
+}
+
+.testimonial--jeanette,
+.testimonial--kira {
+  --card-bg: #fff;
+  --text-primary: #48556a;
+  --text-muted: #676d7e;
 }
 
 * {

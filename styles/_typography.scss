@@ -9,14 +9,9 @@
 }
 
 .testimonial__lead {
-  @include variables.textPreset1;
+  @include variables.textPreset1(600);
 }
 
 .testimonial__body {
   @include variables.textPreset3;
-}
-
-.testimonial--jeanette,
-.testimonial--kira {
-  @include variables.textPresetGray;
 }

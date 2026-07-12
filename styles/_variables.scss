@@ -1,7 +1,7 @@
 $background: #f6f5f6;
 $black: #121212;
 $white: #fff;
-$dark_blue: #19202d;
+$blue500: #19202d;
 $grey100: #e7eaee;
 $grey200: #cfcfcf;
 $grey400: #676d7e;
@@ -16,52 +16,40 @@ $spacing200: 1rem;
 $spacing100: 0.5rem;
 $spacing50: 0.25rem;
 
-@mixin textPreset1 {
+@mixin setFontColor {
   font-family: "Barlow Semi Condensed";
+  color: var(--text-primary, #{$white});
+}
+
+@mixin setStatusColor {
+  font-family: "Barlow Semi Condensed";
+  color: var(--text-muted, #{$white});
+}
+
+@mixin textPreset1($font-weight: 500) {
+  @include setFontColor();
   font-size: 1.25rem;
-  font-weight: 600;
+  font-weight: $font-weight;
   line-height: 120%;
-  color: $white;
 }
 
-@mixin textPreset2 {
-  font-family: "Barlow Semi Condensed";
+@mixin textPreset2($font-weight: 500) {
+  @include setFontColor();
   font-size: 0.8125rem;
-  font-weight: 500;
+  font-weight: $font-weight;
   line-height: 110%;
-  color: $white;
 }
 
-@mixin textPreset3 {
-  font-family: "Barlow Semi Condensed";
+@mixin textPreset3($font-weight: 500) {
+  @include setStatusColor();
   font-size: 0.8125rem;
-  font-weight: 500;
+  font-weight: $font-weight;
   line-height: 140%;
-  color: $white;
 }
 
-@mixin textPreset4 {
-  font-family: "Barlow Semi Condensed";
+@mixin textPreset4($font-weight: 500) {
+  @include setStatusColor();
   font-size: 0.6875rem;
-  font-weight: 500;
+  font-weight: $font-weight;
   line-height: 110%;
-  color: $white;
-}
-
-@mixin textPresetGray {
-  .testimonial__name {
-    color: $grey500;
-  }
-
-  .testimonial__status {
-    color: $grey400;
-  }
-
-  .testimonial__lead {
-    color: $grey500;
-  }
-
-  .testimonial__body {
-    color: $grey400;
-  }
 }

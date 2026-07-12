@@ -7,7 +7,7 @@
   max-width: 19rem;
   padding: variables.$spacing400;
   border-radius: 8px;
-  background-color: variables.$black;
+  background-color: var(--card-bg, #{variables.$black});
   box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
 }
 
@@ -16,25 +16,24 @@
   gap: variables.$spacing200;
 }
 
-.testimonial--daniel {
-  background-color: variables.$purple500;
-}
-
-.testimonial--jonathan {
-  background-color: variables.$grey500;
-}
-
-.testimonial--jeanette,
-.testimonial--kira {
-  background-color: variables.$white;
-}
-
-.testimonial--patrick {
-  background-color: variables.$dark_blue;
-}
-
 img {
   width: 1.75rem;
   height: 1.75rem;
   border-radius: 50%;
+}
+
+.testimonial--daniel {
+  --card-bg: #{variables.$purple500};
+}
+.testimonial--jonathan {
+  --card-bg: #{variables.$grey500};
+}
+.testimonial--patrick {
+  --card-bg: #{variables.$blue500};
+}
+.testimonial--jeanette,
+.testimonial--kira {
+  --card-bg: #{variables.$white};
+  --text-primary: #{variables.$grey500};
+  --text-muted: #{variables.$grey400};
 }
