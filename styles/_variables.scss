@@ -16,21 +16,25 @@ $spacing200: 1rem;
 $spacing100: 0.5rem;
 $spacing50: 0.25rem;
 
-@mixin setStatusColor {
+@mixin setFontColor {
   font-family: "Barlow Semi Condensed";
   color: var(--text-primary, #{$white});
+}
+
+@mixin setStatusColor {
+  font-family: "Barlow Semi Condensed";
   color: var(--text-muted, #{$white});
 }
 
 @mixin textPreset1($font-weight: 500) {
-  @include setStatusColor();
+  @include setFontColor();
   font-size: 1.25rem;
   font-weight: $font-weight;
   line-height: 120%;
 }
 
 @mixin textPreset2($font-weight: 500) {
-  @include setStatusColor();
+  @include setFontColor();
   font-size: 0.8125rem;
   font-weight: $font-weight;
   line-height: 110%;

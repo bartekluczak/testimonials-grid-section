@@ -1,7 +1,6 @@
 .testimonial__name {
   font-family: "Barlow Semi Condensed";
   color: var(--text-primary, #fff);
-  color: var(--text-muted, #fff);
   font-size: 0.8125rem;
   font-weight: 500;
   line-height: 110%;
@@ -9,7 +8,6 @@
 
 .testimonial__status {
   font-family: "Barlow Semi Condensed";
-  color: var(--text-primary, #fff);
   color: var(--text-muted, #fff);
   font-size: 0.6875rem;
   font-weight: 500;
@@ -19,7 +17,6 @@
 .testimonial__lead {
   font-family: "Barlow Semi Condensed";
   color: var(--text-primary, #fff);
-  color: var(--text-muted, #fff);
   font-size: 1.25rem;
   font-weight: 600;
   line-height: 120%;
@@ -27,7 +24,6 @@
 
 .testimonial__body {
   font-family: "Barlow Semi Condensed";
-  color: var(--text-primary, #fff);
   color: var(--text-muted, #fff);
   font-size: 0.8125rem;
   font-weight: 500;
