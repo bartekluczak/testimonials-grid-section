@@ -40,32 +40,25 @@
   background-color: var(--card-bg, #121212);
   box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
 }
-
 .testimonial__header {
   display: flex;
   gap: 1rem;
 }
-
-img {
+.testimonial__image {
   width: 1.75rem;
   height: 1.75rem;
   border-radius: 50%;
 }
-
 .testimonial--daniel {
   --card-bg: #733fc8;
 }
-
 .testimonial--jonathan {
   --card-bg: #48556a;
 }
-
 .testimonial--patrick {
   --card-bg: #19202d;
 }
-
-.testimonial--jeanette,
-.testimonial--kira {
+.testimonial--jeanette, .testimonial--kira {
   --card-bg: #fff;
   --text-primary: #48556a;
   --text-muted: #676d7e;

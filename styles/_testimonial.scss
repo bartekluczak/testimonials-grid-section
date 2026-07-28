@@ -9,31 +9,34 @@
   border-radius: 8px;
   background-color: var(--card-bg, #{variables.$black});
   box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
-}
 
-.testimonial__header {
-  display: flex;
-  gap: variables.$spacing200;
-}
+  &__header {
+    display: flex;
+    gap: variables.$spacing200;
+  }
 
-img {
-  width: 1.75rem;
-  height: 1.75rem;
-  border-radius: 50%;
-}
+  &__image {
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 50%;
+  }
 
-.testimonial--daniel {
-  --card-bg: #{variables.$purple500};
-}
-.testimonial--jonathan {
-  --card-bg: #{variables.$grey500};
-}
-.testimonial--patrick {
-  --card-bg: #{variables.$blue500};
-}
-.testimonial--jeanette,
-.testimonial--kira {
-  --card-bg: #{variables.$white};
-  --text-primary: #{variables.$grey500};
-  --text-muted: #{variables.$grey400};
+  &--daniel {
+    --card-bg: #{variables.$purple500};
+  }
+
+  &--jonathan {
+    --card-bg: #{variables.$grey500};
+  }
+
+  &--patrick {
+    --card-bg: #{variables.$blue500};
+  }
+
+  &--jeanette,
+  &--kira {
+    --card-bg: #{variables.$white};
+    --text-primary: #{variables.$grey500};
+    --text-muted: #{variables.$grey400};
+  }
 }
