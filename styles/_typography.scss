@@ -1,0 +1,17 @@
+@use "../styles/_variables.scss";
+
+.testimonial__name {
+  @include variables.textPreset2;
+}
+
+.testimonial__status {
+  @include variables.textPreset4;
+}
+
+.testimonial__lead {
+  @include variables.textPreset1(600);
+}
+
+.testimonial__body {
+  @include variables.textPreset3;
+}

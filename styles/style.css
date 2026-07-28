@@ -1,11 +1,86 @@
+.testimonial__name {
+  font-family: "Barlow Semi Condensed";
+  color: var(--text-primary, #fff);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 110%;
+}
+
+.testimonial__status {
+  font-family: "Barlow Semi Condensed";
+  color: var(--text-muted, #fff);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 110%;
+}
+
+.testimonial__lead {
+  font-family: "Barlow Semi Condensed";
+  color: var(--text-primary, #fff);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 120%;
+}
+
+.testimonial__body {
+  font-family: "Barlow Semi Condensed";
+  color: var(--text-muted, #fff);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 140%;
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 19rem;
+  padding: 2rem;
+  border-radius: 8px;
+  background-color: var(--card-bg, #121212);
+  box-shadow: 40px 60px 50px -47px rgba(72, 85, 106, 0.25);
+}
+.testimonial__header {
+  display: flex;
+  gap: 1rem;
+}
+.testimonial__image {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+}
+.testimonial--daniel {
+  --card-bg: #733fc8;
+}
+.testimonial--jonathan {
+  --card-bg: #48556a;
+}
+.testimonial--patrick {
+  --card-bg: #19202d;
+}
+.testimonial--jeanette, .testimonial--kira {
+  --card-bg: #fff;
+  --text-primary: #48556a;
+  --text-muted: #676d7e;
+}
+
 * {
   margin: 0;
 }
 
-.name {
-  font-family: "Barlow Semi Condensed";
-  font-size: 1.25rem;
-  font-weight: 600;
-  line-height: 120%;
-  color: #48556a;
+body {
+  background-color: #f6f5f6;
+  padding-block: 2rem;
+}
+
+main {
+  display: grid;
+  justify-items: center;
+  gap: 2rem;
+  padding-inline: 1rem;
+}
+
+.sr-only {
+  position: absolute;
+  clip: rect(0, 0, 0, 0);
 }/*# sourceMappingURL=style.css.map */
